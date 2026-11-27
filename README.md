@@ -9,7 +9,7 @@ REST and MCP API (`https://totalmerchandiseweb3.com/api/v1/`).
 
 ## Install in Bankr
 
-    install the total-merchandise skill from https://github.com/OWNER/REPO/tree/main/total-merchandise
+    install the total-merchandise skill from https://github.com/0xSThompson/total_merchandise_skills/tree/main/total-merchandise
 
 Then, for example, reply to a post that links a Total Merchandise product:
 "@bankrbot buy me that on totalmerchandise".

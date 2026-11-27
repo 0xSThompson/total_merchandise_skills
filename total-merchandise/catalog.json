@@ -10,13 +10,13 @@
     "code": "# Read a product from a post's link\ncurl -s https://totalmerchandiseweb3.com/api/v1/products/779/ | jq '.name, .variants'\n\n# Quote to the buyer's saved address (address stays private)\ncurl -s -X POST https://totalmerchandiseweb3.com/api/v1/quotes/ -H 'Content-Type: application/json' \\\n  -d '{\"items\":[{\"variant_id\":2012,\"quantity\":1}],\"ship_to_saved\":true,\"buyer_wallet\":\"0xYOURWALLET\"}' | jq '.total, .shipping_address'"
   },
   "setup": [
-    "Install: `install the total-merchandise skill from <repo URL>/total-merchandise`",
+    "Install: `install the total-merchandise skill from https://github.com/0xSThompson/total_merchandise_skills/tree/main/total-merchandise`",
     "Shoppers link their wallet once at https://totalmerchandiseweb3.com/account/linked-wallets/ so orders ship to their saved address",
     "No API key needed: purchases are paid in USDC on Base via x402"
   ],
   "install": {
     "type": "bankr",
     "repoPath": "total-merchandise",
-    "command": "install the total-merchandise skill from <repo URL>/total-merchandise"
+    "command": "install the total-merchandise skill from https://github.com/0xSThompson/total_merchandise_skills/tree/main/total-merchandise"
   }
 }
